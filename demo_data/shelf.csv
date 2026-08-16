@@ -1,0 +1,31 @@
+sku,aisle,shelf_number,shelf_position,number_of_facings,shelf_width
+SKU001,Dairy,1,1,3,2.5
+SKU002,Dairy,1,2,4,2.8
+SKU003,Dairy,1,3,4,2.8
+SKU004,Dairy,1,4,2,1.8
+SKU005,Dairy,1,5,2,1.7
+SKU006,Produce,1,6,5,3.5
+SKU007,Produce,1,7,3,2.2
+SKU008,Produce,1,8,3,2.2
+SKU009,Produce,1,9,2,1.5
+SKU010,Produce,1,10,2,1.5
+SKU011,Aisle 2,1,11,4,2.7
+SKU012,Aisle 2,1,12,3,2.2
+SKU013,Aisle 2,1,13,2,1.8
+SKU014,Aisle 2,1,14,3,2.2
+SKU015,Aisle 6,1,15,4,2.5
+SKU016,Aisle 7,1,16,4,2.7
+SKU017,Aisle 7,1,17,4,2.7
+SKU018,Aisle 7,1,18,3,2
+SKU019,Aisle 7,1,19,5,3
+SKU020,Aisle 7,1,20,2,1.8
+SKU021,Aisle 9,1,21,5,3.5
+SKU022,Aisle 9,1,22,4,2.8
+SKU023,Aisle 9,1,23,3,2.2
+SKU024,Aisle 9,1,24,2,1.5
+SKU025,Aisle 9,1,25,3,2.2
+SKU026,Freezer 1,1,26,4,2.8
+SKU027,Freezer 1,1,27,3,2.2
+SKU028,Freezer 1,1,28,3,2.2
+SKU029,Aisle 14,1,29,4,2.8
+SKU030,Aisle 14,1,30,3,2.2

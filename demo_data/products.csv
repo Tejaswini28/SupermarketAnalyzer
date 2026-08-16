@@ -1,0 +1,31 @@
+sku,product_name,category,brand,selling_price,unit_cost
+SKU001,Whole Milk 1 Gallon,Dairy,Valley Farms,3.99,2.35
+SKU002,Greek Yogurt Vanilla 4 Pack,Dairy,Valley Farms,5.99,2.95
+SKU003,Large Eggs 12 Count,Dairy,Happy Hen,3.79,2.18
+SKU004,Cheddar Cheese Block,Dairy,Creamery Co,4.99,2.7
+SKU005,Chocolate Milk,Dairy,Valley Farms,3.49,1.85
+SKU006,Organic Bananas,Produce,Green Grove,0.79,0.49
+SKU007,Hass Avocados,Produce,Green Grove,1.29,0.78
+SKU008,Roma Tomatoes,Produce,Green Grove,0.89,0.44
+SKU009,Baby Spinach 5 oz,Produce,Green Grove,3.49,1.8
+SKU010,Bagged Salad Kit,Produce,Garden Fresh,4.49,2.35
+SKU011,Multigrain Bread,Bakery,Golden Oven,3.49,1.72
+SKU012,Croissant 4 Pack,Bakery,Golden Oven,5.49,2.6
+SKU013,Blueberry Muffins 4 Pack,Bakery,Golden Oven,5.99,2.85
+SKU014,Sourdough Loaf,Bakery,Golden Oven,4.99,2.2
+SKU015,Ground Coffee 12 oz,Grocery,Morning Peak,8.99,4.4
+SKU016,Tomato Basil Pasta Sauce,Grocery,Kitchen Craft,3.29,1.65
+SKU017,Spaghetti 16 oz,Grocery,Kitchen Craft,2.49,1.05
+SKU018,Macaroni & Cheese,Grocery,QuickBite,1.49,0.68
+SKU019,Canned Tomato Soup,Grocery,Pantry Best,2.79,1.4
+SKU020,Premium Olive Oil,Grocery,Oliva,14.99,6.2
+SKU021,Sparkling Water Lime 8 Pack,Beverages,ClearSpring,5.99,3.05
+SKU022,Cola 12 Pack,Beverages,PopWorks,8.49,4.1
+SKU023,Orange Juice 52 oz,Beverages,SunSip,4.79,2.55
+SKU024,Energy Drink,Beverages,Volt,2.99,1.25
+SKU025,Iced Tea 1 Gallon,Beverages,SunSip,3.99,1.95
+SKU026,Frozen Pizza,Frozen,QuickBite,7.99,3.8
+SKU027,Vanilla Ice Cream,Frozen,Creamery Co,6.49,3.1
+SKU028,French Fries,Frozen,QuickBite,4.99,2.25
+SKU029,Paper Towels 6 Roll,Household,HomeCare,9.99,5.15
+SKU030,Laundry Detergent,Household,HomeCare,12.99,6.4
